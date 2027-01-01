@@ -1,7 +1,4 @@
-*.dtb
-*.dtbo
-*.img
-*.ko
+.DS_Store
 .config
 Image
 Image.gz
@@ -34,5 +31,3 @@ vendor_dlkm_staging_archive.tar.gz
 vendor_kernel_boot.img
 vmlinux
 vmlinux.symvers
-
-init.insmod.deepspace.cfg

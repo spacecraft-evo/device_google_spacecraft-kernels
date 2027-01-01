@@ -194,9 +194,9 @@ extra/private/google-modules/display/panels/caimito/panel-gs-cm4.ko
 extra/private/google-modules/display/panels/caimito/panel-gs-km4.ko
 extra/private/google-modules/display/panels/caimito/panel-gs-tk4b.ko
 extra/private/google-modules/display/panels/caimito/panel-gs-tk4c.ko
-extra/private/google-modules/display/panels/muzel/panel-gs-bmea.ko
-extra/private/google-modules/display/panels/muzel/panel-gs-flea.ko
-extra/private/google-modules/display/panels/muzel/panel-gs-fleb.ko
+extra/private/google-modules/display/panels/spacecraft/panel-gs-bmea.ko
+extra/private/google-modules/display/panels/spacecraft/panel-gs-flea.ko
+extra/private/google-modules/display/panels/spacecraft/panel-gs-fleb.ko
 extra/private/google-modules/display/panels/tegu/panel-gs-tg4c.ko
 extra/private/google-modules/fingerprint/qcom/qfs4008/qbt_handler.ko
 extra/private/google-modules/nfc/ese/st54spi.ko
